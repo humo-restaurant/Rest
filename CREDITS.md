@@ -19,11 +19,8 @@
 | Свежий салат | [Pexels 30382433](https://www.pexels.com/photo/30382433/) |
 | Маринованное ассорти | [Pexels 8909133](https://www.pexels.com/photo/8909133/) |
 | Нохат шорпа | [Pexels 17200447](https://www.pexels.com/photo/17200447/) |
-| Мампар | [Wikimedia Commons: Beshbarmak1.jpg](https://commons.wikimedia.org/wiki/File:Beshbarmak1.jpg) |
 | Гуртик | [Wikimedia Commons: Uzbek_Manti_(bright).jpg](https://commons.wikimedia.org/wiki/File:Uzbek_Manti_(bright).jpg) |
 | Пельмени | [Pexels 8601576](https://www.pexels.com/photo/8601576/) |
-| Голубцы | [Pexels 32604529](https://www.pexels.com/photo/32604529/) |
-| Куриный шашлык | [Pexels 39018443](https://www.pexels.com/photo/39018443/) |
 | Шашлык из печени | [Pexels 29358857](https://www.pexels.com/photo/29358857/) |
 | Люля-кебаб | [Wikimedia Commons: Lula_kebab.jpg](https://commons.wikimedia.org/wiki/File:Lula_kebab.jpg) |
 | Самса | [Pexels 16260568](https://www.pexels.com/photo/16260568/) |
@@ -38,8 +35,6 @@
 | Печенье | [Pexels 33650331](https://www.pexels.com/photo/33650331/) |
 | Финики | [Pexels 20520971](https://www.pexels.com/photo/20520971/) |
 | Виноград | [Pexels 5644863](https://www.pexels.com/photo/5644863/) |
-| Водка «Каратау» | [Pexels 4167425](https://www.pexels.com/photo/4167425/) |
-| Вино | [Pexels 13027857](https://www.pexels.com/photo/13027857/) |
 
 Логотип HUMO предоставлен владельцем ресторана.
 
@@ -71,3 +66,8 @@
 | Сок мультифрукт | https://naturaljuice.uz/brendy/sochnaya-dolina/ |
 | Шампанское | https://krymwine.spb.ru/ |
 | Коньяк | http://tashkentvino.com/ |
+| Мампар | https://www.instagram.com/p/DVyN6dmCLsu/ (tabet.kz) |
+| Голубцы | https://www.youtube.com/watch?v=lsASebNIM1A |
+| Куриный шашлык | https://www.m2-shop.ru/recipes/shashlickuriniebedra |
+| Водка «Каратау» | https://ru.linkedin.com/ (пост UzAssets) |
+| Вино | https://rskrf.ru/tips/obzory-i-topy/luchshie-krasnye-vina-sredi-issledovannykh-roskachestvom-v-2022-godu/ |
