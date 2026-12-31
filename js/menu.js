@@ -58,8 +58,8 @@ const dishes = [
         ru: "Традиционный свадебный плов", uz: "An'anaviy to'y oshi", kaa: "Dástúriy toy palawı" } },
     { name: "Куырдак", image: "images/menu/kuyrdak.jpg", category: "hot", desc: {
         ru: "Жаркое из мяса с картофелем", uz: "Go'sht va kartoshkali qovurdoq", kaa: "Gósh hám kartoshkalı quwırdaq" } },
-    { name: "Гуртик", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Uzbek_Manti_(bright).jpg/500px-Uzbek_Manti_(bright).jpg", category: "hot", desc: {
-        ru: "Мясо с тестом и овощами", uz: "Go'sht, xamir va sabzavotlar", kaa: "Gósh, qamır hám palız ónimleri" } },
+    { name: "Манты", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Uzbek_Manti_(bright).jpg/500px-Uzbek_Manti_(bright).jpg", category: "hot", desc: {
+        ru: "На пару, с мясом и луком", uz: "Bug'da pishgan, go'sht va piyoz bilan", kaa: "Puwda pisirilgen, gósh hám piyaz penen" } },
     { name: "Бешбармак", image: "images/menu/beshbarmak.jpg", category: "hot", desc: {
         ru: "Мясо с домашней лапшой", uz: "Go'sht va uy lag'moni", kaa: "Gósh hám úy kesmesi" } },
     { name: "Бурак", image: "images/menu/burak.jpg", category: "hot", desc: {

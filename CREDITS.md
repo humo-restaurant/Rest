@@ -19,7 +19,7 @@
 | Свежий салат | [Pexels 30382433](https://www.pexels.com/photo/30382433/) |
 | Маринованное ассорти | [Pexels 8909133](https://www.pexels.com/photo/8909133/) |
 | Нохат шорпа | [Pexels 17200447](https://www.pexels.com/photo/17200447/) |
-| Гуртик | [Wikimedia Commons: Uzbek_Manti_(bright).jpg](https://commons.wikimedia.org/wiki/File:Uzbek_Manti_(bright).jpg) |
+| Манты | [Wikimedia Commons: Uzbek_Manti_(bright).jpg](https://commons.wikimedia.org/wiki/File:Uzbek_Manti_(bright).jpg) |
 | Пельмени | [Pexels 8601576](https://www.pexels.com/photo/8601576/) |
 | Шашлык из печени | [Pexels 29358857](https://www.pexels.com/photo/29358857/) |
 | Люля-кебаб | [Wikimedia Commons: Lula_kebab.jpg](https://commons.wikimedia.org/wiki/File:Lula_kebab.jpg) |
